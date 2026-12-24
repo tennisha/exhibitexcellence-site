@@ -8,9 +8,9 @@ A local job-search utility for reviewing employer-published jobs, preparing appl
 
 ## Download the Windows pilot
 
-**[Download ExhibitExcellence for Windows — v0.1.0-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.0-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.0-pilot)
+**[Download ExhibitExcellence for Windows — v0.1.1-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.1-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.1-pilot)
 
-The application ZIP is published as a release asset. Extract it and run the utility on your own computer. The website repository’s automatic Source code archives contain the website. A fresh application copy includes no creator resumes, API keys or application history. Final noncommercial release terms remain under review.
+The application ZIP is published as a release asset. Extract it and run the utility on your own computer. The website repository’s automatic Source code archives contain the website. A fresh application copy includes no creator resumes, API keys or application history. Free for personal job searches and free community assistance under the project license. No resale or commercial use without written permission. Third-party terms remain separate.
 
 ## Requirements
 
@@ -25,10 +25,10 @@ Employer feeds, job review, application tracking and reopening saved resume revi
 
 ## Install and launch
 
-1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.0-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
+1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.1-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
 2. Install Python if needed. Python 3.12 is the tested version. Enable **Add Python to PATH** and check `python --version` in a new PowerShell window.
 3. Double-click **Install-Pilot.cmd**. It creates a `.venv` in the application folder and installs required packages there.
-4. For formatted PDFs, also run **Install-PDF-Support.cmd**. DOCX-to-PDF exports require Microsoft Word desktop. The optional PDF library retains its own license terms.
+4. For formatted PDFs, also run **Install-PDF-Support.cmd**. DOCX-to-PDF exports require Microsoft Word desktop. The optional PDF library retains its own terms; the project license does not clear the unresolved PyMuPDF combined-work question.
 5. Double-click **Start-Pilot.cmd**. The app opens at `http://127.0.0.1:8765`. Complete Setup with your own preferences, resume and selected employers.
 6. Use **Stop-Pilot.cmd** when finished. Closing the browser tab leaves the local helper running.
 
@@ -85,3 +85,9 @@ Keep a protected backup of `private/`. Before updating, stop the utility and bac
 - [Tennisha.com](https://tennisha.com)
 - [Mother of Hackers](https://motherofhackers.com)
 
+
+## License and permitted use
+
+[Full license](LICENSE) · [Plain-language summary](https://exhibitexcellence.co/license.html) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+
+The custom license permits free personal job seeking, including paid work, and free community assistance. Resale, paid access, paid client services and other commercial use require written permission. Your personal application materials are excluded. PyMuPDF combined-work compatibility remains unresolved; adding the project license does not waive third-party rights.

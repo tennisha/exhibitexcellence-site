@@ -1,0 +1,147 @@
+EXHIBITEXCELLENCE PERSONAL JOB SEARCH AND NONCOMMERCIAL LICENSE 1.0
+
+Identifier: LicenseRef-ExhibitExcellence-Job-Search-Noncommercial-1.0
+Effective date: December 24, 2026
+Copyright (c) 2026 Tennisha Martin. All rights reserved except as granted below.
+Created by Tennisha Martin of BGH Security. https://tennisha.com
+
+1. SCOPE
+
+"Licensor" means Tennisha Martin, to the extent she owns or controls the rights
+being licensed. "Software" means the original ExhibitExcellence source code,
+scripts, configuration, website materials and documentation distributed with
+these terms, including modifications to those original materials. Separately
+identified third-party materials and users' application materials are excluded.
+
+This is a custom source-available license. It is not an OSI-approved open-source
+license. No ownership of the Software is transferred to you.
+
+2. FREE PERSONAL JOB SEARCH AND COMMUNITY ASSISTANCE
+
+Subject to these terms, Licensor grants you a worldwide, nonexclusive,
+royalty-free copyright license to use, copy, inspect and modify the Software:
+
+(a) for your own job search and career preparation, including finding paid
+employment, internships or contract work, applying for positions, negotiating
+compensation, preparing application materials and practicing for interviews;
+
+(b) for your own noncommercial study, testing and improvement of the Software;
+and
+
+(c) to provide free, noncommercial job-search assistance to other individuals,
+including volunteer and community programs such as BlackGirlsHack, provided
+access to the Software and the assistance are not sold, monetized, or bundled
+with a paid product or service.
+
+Receiving a salary, job offer, signing bonus, contract income or other
+compensation from work you find does not make your own job search commercial
+use under this license. Paying independent providers for your own API usage,
+internet service or computing equipment does not by itself make an otherwise
+permitted use commercial. This license imposes no donation or salary-sharing
+obligation.
+
+Unconditional voluntary donations supporting a free community program are
+permitted. Access, features and assistance must not depend on a donation or
+payment, and a donation must not purchase preferential or paid services.
+
+3. COMMERCIAL USE IS NOT GRANTED
+
+Except for the express personal-job-search permission in Section 2, you must
+obtain Licensor's separate written permission before any commercial use.
+Without that permission, you may not, directly or indirectly:
+
+(a) sell, rent, sublicense for payment, or otherwise charge for copies of the
+Software, modifications, access, hosting, subscriptions or Software features;
+
+(b) use the Software in paid recruiting, resume writing, coaching, placement,
+consulting or other services for clients or customers;
+
+(c) incorporate, bundle or offer the Software as part of a paid product,
+service, membership or training program, or monetize its operation through
+advertising, lead sales, data sales or similar commercial activity; or
+
+(d) use the Software for internal commercial business operations, such as an
+employer's recruiting, staffing or human-resources service.
+
+These restrictions apply to original and modified copies, including hosted
+versions, and apply regardless of whether an operator is a business,
+individual, nonprofit or other organization. The permissions for an
+individual's own paid-employment search and for free community assistance
+remain as expressly stated in Section 2. Commercial permission requests may
+be made through https://tennisha.com.
+
+4. FREE SHARING AND MODIFICATIONS
+
+You may redistribute original or modified copies free of charge solely for
+the permitted purposes, provided that you:
+
+(a) include this complete license and all applicable third-party notices;
+(b) retain copyright, creator-credit and attribution notices;
+(c) identify material changes and do not imply that Licensor endorses them;
+(d) distribute your modifications to the Software subject to these same
+permissions and restrictions; and
+(e) do not include another person's resumes, credentials, API keys,
+application records or other personal workspace data without authorization.
+
+Each recipient must comply with these terms. You may not remove these
+restrictions, grant rights to the Software that you do not have, or offer the
+Software under terms that purport to permit its commercial use.
+
+5. YOUR APPLICATION MATERIALS AND OUTPUTS
+
+This license does not restrict your own resumes, cover letters, interview
+notes, career plans, application records or other personal application
+materials merely because you prepare, edit or store them using the Software.
+You may submit and otherwise use those materials to obtain paid work without
+permission from Licensor or a payment to Licensor.
+
+This exception does not grant rights in Software source code, Software assets,
+employer job descriptions, third-party content or other material you do not
+otherwise have permission to use. AI providers' terms continue to apply. No
+claim about copyright ownership or copyrightability of AI output is made.
+
+6. THIRD-PARTY RIGHTS AND DEPENDENCY LIMITS
+
+This license applies only to rights Licensor can grant. Third-party software,
+services, fonts, data, trademarks and other materials retain their own terms;
+this license neither replaces nor restricts those independent licenses.
+See THIRD_PARTY_NOTICES.md.
+
+In particular, this license does not relicense PyMuPDF or MuPDF, grant a
+commercial license from their publisher, waive AGPL obligations, or establish
+that a combined PDF-enabled application is compatible with these restrictions.
+Dependency compatibility remains unresolved. This license alone is not
+permission to distribute a combined work in conflict with another license;
+required rights or a compatible implementation must be obtained first.
+
+Licensor grants no trademark rights beyond accurate attribution, no patent
+license, and no rights in an employer's job listings or a user's personal data.
+Do not imply endorsement by Licensor, BGH Security or BlackGirlsHack.
+
+7. TERMINATION AND RIGHTS RESERVED
+
+Rights not expressly granted are reserved. Material violation of these terms
+terminates the permissions granted to you. If Licensor gives written notice
+and the violation is cured within 30 days of receipt, permissions are restored
+unless the violation was deliberate or has previously occurred. Upon
+termination, stop using and distributing the Software and remove your copies,
+subject to retention required by law. Your personal application materials
+remain outside the Software license as described in Section 5.
+
+Nothing in these terms limits fair use or other rights that applicable law
+provides independently of this license. Any separate written agreement with
+Licensor governs the additional rights expressly granted by that agreement.
+
+8. NO WARRANTY OR LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE, TITLE AND NONINFRINGEMENT. LICENSOR IS NOT LIABLE FOR CLAIMS,
+DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE. NO JOB,
+INTERVIEW, ACCURATE AI OUTPUT, EMPLOYER ACCESS OR SERVICE AVAILABILITY IS
+GUARANTEED. REVIEW GENERATED MATERIALS AND MAINTAIN YOUR OWN DATA BACKUPS.
+
+If a provision is unenforceable, the remaining provisions continue to the
+extent permitted by law. This license does not limit liabilities or rights
+that applicable law does not allow to be limited.
