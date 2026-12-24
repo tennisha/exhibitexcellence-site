@@ -6,11 +6,11 @@ A local job-search utility for reviewing employer-published jobs, preparing appl
 
 **[Read the full public user guide](https://exhibitexcellence.co/guide.html)** · [Project website](https://exhibitexcellence.co)
 
-## Availability
+## Download the Windows pilot
 
-This documentation is public and requires no sign-in. The utility is still a private Windows-first pilot; a public application download and final noncommercial release terms are being prepared. This website repository contains the informational website and documentation, not the application or anyone's personal data.
+**[Download ExhibitExcellence for Windows — v0.1.0-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.0-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.0-pilot)
 
-The instructions below apply once you have a copy of the pilot application files. The website ZIP cannot run the utility. Public documentation access does not grant access to the private application or change its licensing.
+The application ZIP is published as a release asset. Extract it and run the utility on your own computer. The website repository’s automatic Source code archives contain the website. A fresh application copy includes no creator resumes, API keys or application history. Final noncommercial release terms remain under review.
 
 ## Requirements
 
@@ -19,38 +19,20 @@ The instructions below apply once you have a copy of the pilot application files
 - Your own PDF or DOCX resume for resume-based features.
 - Internet for employer feeds, connection checks, updates and AI requests. Saved records can be reviewed offline.
 - `pypdf` for PDF text import, and the current pilot's additional PDF library and suitable fonts for formatted exports. DOCX-to-PDF export also requires Microsoft Word desktop.
-- Your own OpenAI or Claude API account, compatible model and API credits for cover letters, interview preparation and career planning. Chat subscriptions do not supply API credits. Research needs compatible web-search access.
+- Your own OpenAI or Claude API account, compatible model and API credits for AI resume suggestions, cover letters, interview preparation and career planning. Chat subscriptions do not supply API credits. Research needs compatible web-search access.
 
-Employer feeds, job review, application tracking and the existing local resume-suggestion workflow do **not** require an AI key.
+Employer feeds, job review, application tracking and reopening saved resume reviews do **not** require an AI key. Generating new AI resume suggestions requires your selected provider’s key and credits.
 
 ## Install and launch
 
-1. Install Python, open a new PowerShell window, and check `python --version`.
-2. Extract your pilot application files. Open PowerShell in the folder containing `review_app.py`, `requirements.txt` and `Start-Pilot.cmd`.
-3. Install the project requirements:
+1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.0-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
+2. Install Python if needed. Python 3.12 is the tested version. Enable **Add Python to PATH** and check `python --version` in a new PowerShell window.
+3. Double-click **Install-Pilot.cmd**. It creates a `.venv` in the application folder and installs required packages there.
+4. For formatted PDFs, also run **Install-PDF-Support.cmd**. DOCX-to-PDF exports require Microsoft Word desktop. The optional PDF library retains its own license terms.
+5. Double-click **Start-Pilot.cmd**. The app opens at `http://127.0.0.1:8765`. Complete Setup with your own preferences, resume and selected employers.
+6. Use **Stop-Pilot.cmd** when finished. Closing the browser tab leaves the local helper running.
 
-   ```powershell
-   python -m pip install -r requirements.txt
-   ```
-
-   The current formatted-PDF features also use:
-
-   ```powershell
-   python -m pip install PyMuPDF
-   ```
-
-   PyMuPDF retains its AGPL/commercial terms. The application's final noncommercial release and dependency compatibility are still under review; these pilot instructions are not a new license grant.
-
-4. Double-click **Start-Pilot.cmd**, or run:
-
-   ```powershell
-   python review_app.py --launch
-   ```
-
-5. The utility opens locally at `http://127.0.0.1:8765`. This loopback address is separate from the public HTTPS website. A fresh copy creates an empty local workspace.
-6. Open **Search setup**, save preferences, upload a resume, select and check employers, then **Refresh selected employers**.
-
-To stop the helper, use **Stop-Pilot.cmd** or `python review_app.py --stop`. Closing the browser tab does not stop it. If port 8765 is occupied, use `python review_app.py --launch --port 8768` and the printed address.
+The [full user guide](https://exhibitexcellence.co/guide.html#install) includes requirements and troubleshooting.
 
 ## Features and use cases
 
