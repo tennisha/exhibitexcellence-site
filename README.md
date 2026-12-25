@@ -8,7 +8,7 @@ A local job-search utility for reviewing employer-published jobs, preparing appl
 
 ## Download the Windows pilot
 
-**[Download ExhibitExcellence for Windows — v0.1.6-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.6-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.6-pilot)
+**[Download ExhibitExcellence for Windows — v0.1.7-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.7-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.7-pilot)
 
 The application ZIP contains the Python source, launchers, employer configuration and user instructions needed to run the utility on your own computer. The website repository’s automatic Source code archives contain the website. A fresh application copy includes no creator resumes, API keys or application history. Free for personal job searches and free community assistance under the project license. No resale or commercial use without written permission. Third-party terms remain separate.
 
@@ -25,7 +25,7 @@ Employer feeds, job review, application tracking and reopening saved resume revi
 
 ## Install and launch
 
-1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.6-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
+1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.7-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
 2. Install Python if needed. Python 3.12 is the tested version. Enable **Add Python to PATH** and check `python --version` in a new PowerShell window.
 3. Double-click **Install-Pilot.cmd**. It creates a `.venv` in the application folder and installs required packages there.
 4. For formatted PDFs, also run **Install-PDF-Support.cmd**. DOCX-to-PDF exports require Microsoft Word desktop. The optional PDF library retains its own terms; the project license does not clear the unresolved PyMuPDF combined-work question.
@@ -40,7 +40,7 @@ The [full user guide](https://exhibitexcellence.co/guide.html#install) includes 
 | --- | --- | --- |
 | Search preferences | In **Search setup**, set annual USD total-compensation minimum, preferred minimum and target; role tracks and levels; title keywords; work modes; and relocation preferences. | Focus on director roles while allowing selected senior-manager opportunities, or choose individual-contributor or entry-level roles. |
 | Employer selection and discovery | Select employers, save, check connections and refresh. Load the optional revenue directory to browse sectors or top-50 matches. Paste official careers URLs to check additional supported boards. | Explore employers directly without depending on a paid job aggregator. Directory entries are not automatically connected feeds. |
-| Employer updates | In **Search setup → Employers & connections**, choose **Update employers**. Select any new companies, save and refresh jobs. | Get newly published connections while keeping saved jobs, uploaded resumes, application versions, keys and selections. New companies are not automatically selected. |
+| Employer updates | In **Search setup → Employers & connections**, choose **Check for updates**. Select any new companies, save and refresh jobs. | Get newly published connections while keeping saved jobs, uploaded resumes, application versions, keys and selections. New companies are not automatically selected. |
 | Resume upload | In **Your resumes**, upload a PDF/DOCX and preview extracted text. | Add your own baseline without editing configuration files. Files are limited to 10 MiB; PDFs must have readable text, no encryption and at most 20 pages. |
 | Job review | Browse six numbered rows per page, filter results and select a title for its evidence panel. Use **Save**, **Skip**, **Already applied**, **Undo** or **Move to review**. | Keep useful opportunities organized while retaining earlier choices. |
 | Experience checks | Review **Required**, **Nice to have** and **Status unclear** before tailoring; answer with facts you can support. | Identify a genuine requirement before spending time revising bullets. |
@@ -66,15 +66,17 @@ Review the input disclosure before generating. Research sends public company/rol
 
 The application stores profiles, imported resumes, reviews, letters, API settings, tracking and reports in `private/`. Generated reports use `output/`; temporary work uses `tmp/`. These are not automatically backed up to GitHub. Apart from saved API keys, the utility does not encrypt workspace data.
 
-Keep a protected backup of `private/`. Before updating, stop the utility and back up your workspace. Use the update method supplied with your pilot copy, retain your own `private/` folder, restart and reload the browser. Do not replace your private data with examples or another person's workspace.
+Keep a protected backup of `private/` and `output/`. The in-app installer creates a local update backup and handles the restart. For a manual installation, stop the utility first and retain your own private data. Do not replace it with examples or another person's workspace.
 
-## Get employer updates without replacing saved work
+## Update the app and employers without replacing saved work
 
-Choose **Search setup → Employers & connections → Update employers**. This downloads the published company list from the public GitHub repository and adds compatible new connections. Your saved jobs, resumes, reviewed drafts, applications, API settings and selections stay on your computer. An AI key is not needed.
+Choose **Search setup → Employers & connections → Check for updates**. This checks the official app release and adds compatible company connections. Select new companies, save the selection, then refresh jobs. An AI key is not needed and no resume, saved job or API key is sent to the update service.
 
-Select any newly added companies, choose **Save employer selection**, then **Refresh selected employers**. Your previous connections stay available. Repeating the update does not create duplicates. If the connection needs a newer app version or conflicts with an existing connection, the app keeps the existing connection and provides update instructions.
+If an app release is available, save open edits in every tab and choose **Install update & restart EE**. EE verifies the official ZIP and its file inventory, makes a local backup of app files and saved work, installs the app files and restarts. A preservation check compares saved files before and after. Your jobs, resumes, reviewed drafts, applications, API settings and employer selections stay in place. Active saves, AI work, feed refreshes and connection checks must finish before installation.
 
-People on v0.1.4 or earlier need one application update to get this button. Stop the utility, back up the application folder, extract the new ZIP into that folder and replace the supplied application files while retaining **private/** and **output/**. Run **Install-Pilot.cmd**, then **Start-Pilot.cmd**. Future compatible company-list updates use the button; new application features or connectors can still require an application update.
+A failed startup restores the previous app. For an interrupted update, run **Start-Pilot.cmd** to recover before opening EE. Keep the backup under **private/app-updates/** until you have checked the result. Backups stay on your computer and contain private information; protect them as you protect your resume and keys.
+
+**One final manual update is required for v0.1.6 and earlier:** stop the app, back up the application folder, extract this release into the existing folder while keeping **private/** and **output/**, run **Install-Pilot.cmd**, then **Start-Pilot.cmd**. That installs the updater. Later compatible app releases use the button. Dependency or data-format changes, modified app files, development checkouts and separate app/data-folder configurations still need a manual update. The updater never installs Python or changes the virtual environment automatically.
 
 ## Common questions
 
@@ -109,9 +111,9 @@ If value is not documented, EE can ask **Optional outcome details** questions ti
 
 The review prioritizes up to 12 useful changes and up to 8 impact questions per run, within the original format. It does not invent savings, revenue, percentages, benefits or causal claims to make a bullet sound stronger. A separate AI factual review checks the changes and the questions. New engine reviews use these rules; earlier saved versions remain available.
 
-## Included in v0.1.6-pilot
+## Included in v0.1.7-pilot
 
-The new **Update employers** button retrieves compatible public company connections while preserving your workspace and unsaved Setup edits. Offline or invalid updates retain the previous list. It updates the employer catalog; it does not replace application code.
+**Check for updates** now checks both app improvements and employer additions. Available app releases can be verified, backed up, installed and restarted from EE while preserving saved work. New employer additions stay unselected. Existing AI action/value reviews and original-format PDF exports remain available.
 
 Job rows show short posting-requirement excerpts, preserving required and nice-to-have wording. Unloaded descriptions are marked explicitly. The default pay filter hides annual USD salary/total-pay ranges wholly below your minimum; unpublished pay remains separate. Choose **Published ranges reaching minimum** for stricter screening or **Show all pay** to review bonus/equity possibilities. These filters preserve saved work. Sidebar badges and the list use the same filters and explain the retained totals.
 
