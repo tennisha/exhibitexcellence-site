@@ -1,0 +1,2720 @@
+{
+  "schema_version": 1,
+  "catalog_revision": "1a1ec1ff9b3f067c829604c9aff9e83d492e84dbcd809d11bdbecc1154fe5f2f",
+  "employers": [
+    {
+      "id": "redwoodsoftware",
+      "name": "Redwood Software",
+      "provider": "greenhouse",
+      "board_token": "redwoodsoftware",
+      "careers_url": "https://job-boards.greenhouse.io/redwoodsoftware",
+      "industry_tags": [
+        "enterprise software",
+        "automation"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "rapidfortinc",
+      "name": "RapidFort",
+      "provider": "greenhouse",
+      "board_token": "rapidfortinc",
+      "careers_url": "https://job-boards.greenhouse.io/rapidfortinc",
+      "industry_tags": [
+        "cybersecurity",
+        "software supply chain"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "provider": "greenhouse",
+      "board_token": "cloudflare",
+      "careers_url": "https://job-boards.greenhouse.io/cloudflare",
+      "industry_tags": [
+        "cybersecurity",
+        "cloud infrastructure"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "datadog",
+      "name": "Datadog",
+      "provider": "greenhouse",
+      "board_token": "datadog",
+      "careers_url": "https://job-boards.greenhouse.io/datadog",
+      "industry_tags": [
+        "enterprise software",
+        "observability"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "okta",
+      "name": "Okta",
+      "provider": "greenhouse",
+      "board_token": "okta",
+      "careers_url": "https://job-boards.greenhouse.io/okta",
+      "industry_tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "elastic",
+      "name": "Elastic",
+      "provider": "greenhouse",
+      "board_token": "elastic",
+      "careers_url": "https://job-boards.greenhouse.io/elastic",
+      "industry_tags": [
+        "enterprise software",
+        "cybersecurity"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "gitlab",
+      "name": "GitLab",
+      "provider": "greenhouse",
+      "board_token": "gitlab",
+      "careers_url": "https://job-boards.greenhouse.io/gitlab",
+      "industry_tags": [
+        "enterprise software",
+        "developer tools"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "rubrik",
+      "name": "Rubrik",
+      "provider": "greenhouse",
+      "board_token": "rubrik",
+      "careers_url": "https://job-boards.greenhouse.io/rubrik",
+      "industry_tags": [
+        "cybersecurity",
+        "data protection"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "zscaler",
+      "name": "Zscaler",
+      "provider": "greenhouse",
+      "board_token": "zscaler",
+      "careers_url": "https://job-boards.greenhouse.io/zscaler",
+      "industry_tags": [
+        "cybersecurity",
+        "cloud security"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "axonius",
+      "name": "Axonius",
+      "provider": "greenhouse",
+      "board_token": "axonius",
+      "careers_url": "https://job-boards.greenhouse.io/axonius",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "chainguard",
+      "name": "Chainguard",
+      "provider": "greenhouse",
+      "board_token": "chainguard",
+      "careers_url": "https://job-boards.greenhouse.io/chainguard",
+      "industry_tags": [
+        "cybersecurity",
+        "software supply chain"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "wiz",
+      "name": "Wiz",
+      "provider": "greenhouse",
+      "board_token": "wizinc",
+      "careers_url": "https://job-boards.greenhouse.io/wizinc",
+      "industry_tags": [
+        "cybersecurity",
+        "cloud security"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "sentinelone",
+      "name": "SentinelOne",
+      "provider": "greenhouse",
+      "board_token": "sentinellabs",
+      "careers_url": "https://job-boards.greenhouse.io/sentinellabs",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "tenable",
+      "name": "Tenable",
+      "provider": "greenhouse",
+      "board_token": "tenableinc",
+      "careers_url": "https://job-boards.greenhouse.io/tenableinc",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "samsara",
+      "name": "Samsara",
+      "provider": "greenhouse",
+      "board_token": "samsara",
+      "careers_url": "https://job-boards.greenhouse.io/samsara",
+      "industry_tags": [
+        "enterprise software",
+        "connected operations"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "motive",
+      "name": "Motive",
+      "provider": "greenhouse",
+      "board_token": "gomotive",
+      "careers_url": "https://job-boards.greenhouse.io/gomotive",
+      "industry_tags": [
+        "enterprise software",
+        "fleet technology"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "provider": "greenhouse",
+      "board_token": "anthropic",
+      "careers_url": "https://job-boards.greenhouse.io/anthropic",
+      "industry_tags": [
+        "AI",
+        "technical education"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "provider": "ashby",
+      "board_token": "openai",
+      "careers_url": "https://jobs.ashbyhq.com/openai",
+      "industry_tags": [
+        "AI",
+        "enterprise software"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "vanta",
+      "name": "Vanta",
+      "provider": "ashby",
+      "board_token": "vanta",
+      "careers_url": "https://jobs.ashbyhq.com/vanta",
+      "industry_tags": [
+        "cybersecurity",
+        "compliance"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "provider": "amazon",
+      "board_token": "amazon",
+      "careers_url": "https://www.amazon.jobs/en/search?country=USA&region=Virginia",
+      "industry_tags": [
+        "cloud infrastructure",
+        "enterprise software",
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "search_scope": {
+        "country": "USA",
+        "region": "Virginia",
+        "queries": [
+          "director",
+          "senior manager",
+          "sr. manager",
+          "head",
+          "vice president"
+        ]
+      }
+    },
+    {
+      "id": "hackerone",
+      "name": "HackerOne",
+      "provider": "ashby",
+      "board_token": "hackerone",
+      "careers_url": "https://jobs.ashbyhq.com/hackerone",
+      "industry_tags": [
+        "cybersecurity",
+        "security research"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:37+00:00"
+    },
+    {
+      "id": "bugcrowd",
+      "name": "Bugcrowd",
+      "provider": "greenhouse",
+      "board_token": "bugcrowd",
+      "careers_url": "https://job-boards.greenhouse.io/bugcrowd",
+      "industry_tags": [
+        "cybersecurity",
+        "security research"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:37+00:00"
+    },
+    {
+      "id": "huntress",
+      "name": "Huntress",
+      "provider": "greenhouse",
+      "board_token": "huntress",
+      "careers_url": "https://job-boards.greenhouse.io/huntress",
+      "industry_tags": [
+        "cybersecurity",
+        "managed security"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:37+00:00"
+    },
+    {
+      "id": "recordedfuture",
+      "name": "Recorded Future",
+      "provider": "greenhouse",
+      "board_token": "recordedfuture",
+      "careers_url": "https://job-boards.greenhouse.io/recordedfuture",
+      "industry_tags": [
+        "cybersecurity",
+        "threat intelligence"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:37+00:00"
+    },
+    {
+      "id": "1password",
+      "name": "1Password",
+      "provider": "ashby",
+      "board_token": "1password",
+      "careers_url": "https://jobs.ashbyhq.com/1password",
+      "industry_tags": [
+        "cybersecurity",
+        "identity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:37+00:00"
+    },
+    {
+      "id": "grafanalabs",
+      "name": "Grafana Labs",
+      "provider": "greenhouse",
+      "board_token": "grafanalabs",
+      "careers_url": "https://job-boards.greenhouse.io/grafanalabs",
+      "industry_tags": [
+        "enterprise software",
+        "observability"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:37+00:00"
+    },
+    {
+      "id": "saucelabs",
+      "name": "Sauce Labs",
+      "provider": "greenhouse",
+      "board_token": "saucelabs",
+      "careers_url": "https://job-boards.greenhouse.io/saucelabs",
+      "industry_tags": [
+        "software testing",
+        "developer tools"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:37+00:00"
+    },
+    {
+      "id": "launchdarkly",
+      "name": "LaunchDarkly",
+      "provider": "greenhouse",
+      "board_token": "launchdarkly",
+      "careers_url": "https://job-boards.greenhouse.io/launchdarkly",
+      "industry_tags": [
+        "developer tools",
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:37+00:00"
+    },
+    {
+      "id": "datacamp",
+      "name": "DataCamp",
+      "provider": "greenhouse",
+      "board_token": "datacamp",
+      "careers_url": "https://job-boards.greenhouse.io/datacamp",
+      "industry_tags": [
+        "education",
+        "technical education",
+        "AI"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:38+00:00"
+    },
+    {
+      "id": "duolingo",
+      "name": "Duolingo",
+      "provider": "greenhouse",
+      "board_token": "duolingo",
+      "careers_url": "https://job-boards.greenhouse.io/duolingo",
+      "industry_tags": [
+        "education",
+        "learning technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:38+00:00"
+    },
+    {
+      "id": "guidepointsecurity",
+      "name": "GuidePoint Security",
+      "provider": "greenhouse",
+      "board_token": "guidepointsecurity",
+      "careers_url": "https://job-boards.greenhouse.io/guidepointsecurity",
+      "industry_tags": [
+        "cybersecurity",
+        "security consulting"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-21T16:45:38+00:00"
+    },
+    {
+      "id": "adobe",
+      "name": "Adobe",
+      "provider": "workday",
+      "board_token": "adobe.wd5.myworkdayjobs.com/external_experienced",
+      "careers_url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced",
+      "industry_tags": [
+        "software",
+        "creative technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T00:53:37+00:00",
+      "verification": "Reported public listing pagination and sample full description checked."
+    },
+    {
+      "id": "capital_one",
+      "name": "Capital One",
+      "provider": "workday",
+      "board_token": "capitalone.wd12.myworkdayjobs.com/Capital_One",
+      "careers_url": "https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One",
+      "industry_tags": [
+        "financial services"
+      ],
+      "enabled": true,
+      "directory_aliases": [
+        "Capital One Financial"
+      ],
+      "connection_verified_at": "2026-12-22T00:54:42+00:00",
+      "verification": "Reported public listing pagination and sample full description checked."
+    },
+    {
+      "id": "mastercard",
+      "name": "Mastercard",
+      "provider": "workday",
+      "board_token": "mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+      "careers_url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers",
+      "industry_tags": [
+        "financial services",
+        "payments"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T00:53:50+00:00",
+      "verification": "Reported public listing pagination and sample full description checked."
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "provider": "workday",
+      "board_token": "salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+      "careers_url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site",
+      "industry_tags": [
+        "software",
+        "cloud"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T00:54:36+00:00",
+      "verification": "Reported public listing pagination and sample full description checked."
+    },
+    {
+      "id": "palantir",
+      "name": "Palantir",
+      "provider": "lever",
+      "board_token": "palantir",
+      "careers_url": "https://jobs.lever.co/palantir",
+      "industry_tags": [
+        "software",
+        "AI"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T00:51:09+00:00",
+      "verification": "Reported public listing pagination and sample full description checked."
+    },
+    {
+      "id": "jumpcloud",
+      "name": "JumpCloud",
+      "provider": "lever",
+      "board_token": "jumpcloud",
+      "careers_url": "https://jobs.lever.co/jumpcloud",
+      "industry_tags": [
+        "cybersecurity",
+        "software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T00:51:16+00:00",
+      "verification": "Reported public listing pagination and sample full description checked."
+    },
+    {
+      "id": "airbnb",
+      "name": "Airbnb",
+      "provider": "greenhouse",
+      "board_token": "airbnb",
+      "careers_url": "https://job-boards.greenhouse.io/airbnb",
+      "industry_tags": [
+        "Technology",
+        "Internet Services and Retailing"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:00:31+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Airbnb"
+    },
+    {
+      "id": "expedia_group",
+      "name": "Expedia Group",
+      "provider": "workday",
+      "board_token": "expedia.wd108.myworkdayjobs.com/search",
+      "careers_url": "https://expedia.wd108.myworkdayjobs.com/en-US/search",
+      "industry_tags": [
+        "Technology",
+        "Internet Services and Retailing"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:00:32+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Expedia Group"
+    },
+    {
+      "id": "tiaa",
+      "name": "TIAA",
+      "provider": "workday",
+      "board_token": "tiaa.wd1.myworkdayjobs.com/Search",
+      "careers_url": "https://tiaa.wd1.myworkdayjobs.com/en-US/Search",
+      "industry_tags": [
+        "Financials",
+        "Insurance: Life, Health (Mutual)"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:00:38+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "TIAA"
+    },
+    {
+      "id": "doordash",
+      "name": "DoorDash",
+      "provider": "greenhouse",
+      "board_token": "doordashusa",
+      "careers_url": "https://job-boards.greenhouse.io/doordashusa",
+      "industry_tags": [
+        "Technology",
+        "Internet Services and Retailing"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:00:46+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "DoorDash"
+    },
+    {
+      "id": "travelers",
+      "name": "Travelers",
+      "provider": "workday",
+      "board_token": "travelers.wd5.myworkdayjobs.com/External",
+      "careers_url": "https://travelers.wd5.myworkdayjobs.com/en-US/External",
+      "industry_tags": [
+        "Financials",
+        "Insurance: Property and Casualty (Stock)"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:00:51+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Travelers"
+    },
+    {
+      "id": "fiserv",
+      "name": "Fiserv",
+      "provider": "workday",
+      "board_token": "fiserv.wd5.myworkdayjobs.com/EXT",
+      "careers_url": "https://fiserv.wd5.myworkdayjobs.com/en-US/EXT",
+      "industry_tags": [
+        "Business Services",
+        "Financial Data Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:01:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Fiserv"
+    },
+    {
+      "id": "humana",
+      "name": "Humana",
+      "provider": "workday",
+      "board_token": "humana.wd5.myworkdayjobs.com/Humana_External_Career_Site",
+      "careers_url": "https://humana.wd5.myworkdayjobs.com/en-US/Humana_External_Career_Site",
+      "industry_tags": [
+        "Health Care",
+        "Health Care: Insurance and Managed Care"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:01:11+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Humana"
+    },
+    {
+      "id": "paypal_holdings",
+      "name": "PayPal Holdings",
+      "provider": "workday",
+      "board_token": "paypal.wd1.myworkdayjobs.com/jobs",
+      "careers_url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs",
+      "industry_tags": [
+        "Business Services",
+        "Financial Data Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:01:22+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "PayPal Holdings"
+    },
+    {
+      "id": "nike",
+      "name": "Nike",
+      "provider": "workday",
+      "board_token": "nike.wd1.myworkdayjobs.com/nke",
+      "careers_url": "https://nike.wd1.myworkdayjobs.com/en-US/nke",
+      "industry_tags": [
+        "Apparel",
+        "Apparel"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:01:45+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Nike"
+    },
+    {
+      "id": "broadcom",
+      "name": "Broadcom",
+      "provider": "workday",
+      "board_token": "broadcom.wd1.myworkdayjobs.com/External_Career",
+      "careers_url": "https://broadcom.wd1.myworkdayjobs.com/en-US/External_Career",
+      "industry_tags": [
+        "Technology",
+        "Semiconductors and Other Electronic Components"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:01:47+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Broadcom"
+    },
+    {
+      "id": "procter_gamble",
+      "name": "Procter & Gamble",
+      "provider": "workday",
+      "board_token": "pg.wd5.myworkdayjobs.com/1000",
+      "careers_url": "https://pg.wd5.myworkdayjobs.com/en-US/1000",
+      "industry_tags": [
+        "Household Products",
+        "Household and Personal Products"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:02:29+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Procter & Gamble"
+    },
+    {
+      "id": "intel",
+      "name": "Intel",
+      "provider": "workday",
+      "board_token": "intel.wd1.myworkdayjobs.com/External",
+      "careers_url": "https://intel.wd1.myworkdayjobs.com/en-US/External",
+      "industry_tags": [
+        "Technology",
+        "Semiconductors and Other Electronic Components"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:02:33+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Intel"
+    },
+    {
+      "id": "hp",
+      "name": "HP",
+      "provider": "workday",
+      "board_token": "hp.wd5.myworkdayjobs.com/ExternalCareerSite",
+      "careers_url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite",
+      "industry_tags": [
+        "Technology",
+        "Computers, Office Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:03:00+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "HP"
+    },
+    {
+      "id": "cencora",
+      "name": "Cencora",
+      "provider": "workday",
+      "board_token": "myhrabc.wd5.myworkdayjobs.com/Global",
+      "careers_url": "https://myhrabc.wd5.myworkdayjobs.com/en-US/Global",
+      "industry_tags": [
+        "Health Care",
+        "Wholesalers: Health Care"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:03:26+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Cencora"
+    },
+    {
+      "id": "morgan_stanley",
+      "name": "Morgan Stanley",
+      "provider": "workday",
+      "board_token": "ms.wd5.myworkdayjobs.com/External",
+      "careers_url": "https://ms.wd5.myworkdayjobs.com/en-US/External",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:03:29+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Morgan Stanley"
+    },
+    {
+      "id": "carvana",
+      "name": "Carvana",
+      "provider": "greenhouse",
+      "board_token": "carvana",
+      "careers_url": "https://job-boards.greenhouse.io/carvana",
+      "industry_tags": [
+        "Retailing",
+        "Automotive Retailing, Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:03:31+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Carvana"
+    },
+    {
+      "id": "dxc_technology",
+      "name": "DXC Technology",
+      "provider": "workday",
+      "board_token": "dxctechnology.wd1.myworkdayjobs.com/DXCJobs",
+      "careers_url": "https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs",
+      "industry_tags": [
+        "Technology",
+        "Information Technology Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:04:12+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "DXC Technology"
+    },
+    {
+      "id": "stryker",
+      "name": "Stryker",
+      "provider": "workday",
+      "board_token": "stryker.wd1.myworkdayjobs.com/StrykerCareers",
+      "careers_url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers",
+      "industry_tags": [
+        "Health Care",
+        "Medical Products and Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:04:31+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Stryker"
+    },
+    {
+      "id": "wells_fargo",
+      "name": "Wells Fargo",
+      "provider": "workday",
+      "board_token": "wf.wd1.myworkdayjobs.com/WellsFargoJobs",
+      "careers_url": "https://wf.wd1.myworkdayjobs.com/en-US/WellsFargoJobs",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:04:47+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Wells Fargo"
+    },
+    {
+      "id": "hewlett_packard_enterprise",
+      "name": "Hewlett Packard Enterprise",
+      "provider": "workday",
+      "board_token": "hpe.wd5.myworkdayjobs.com/Jobsathpe",
+      "careers_url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe",
+      "industry_tags": [
+        "Technology",
+        "Computers, Office Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:05:06+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Hewlett Packard Enterprise"
+    },
+    {
+      "id": "micron_technology",
+      "name": "Micron Technology",
+      "provider": "workday",
+      "board_token": "micron.wd1.myworkdayjobs.com/External",
+      "careers_url": "https://micron.wd1.myworkdayjobs.com/en-US/External",
+      "industry_tags": [
+        "Technology",
+        "Semiconductors and Other Electronic Components"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:06:58+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Micron Technology"
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA",
+      "provider": "workday",
+      "board_token": "nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+      "careers_url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite",
+      "industry_tags": [
+        "Technology",
+        "Semiconductors and Other Electronic Components"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:06:59+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Nvidia"
+    },
+    {
+      "id": "rtx",
+      "name": "RTX",
+      "provider": "workday",
+      "board_token": "globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway",
+      "careers_url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway",
+      "industry_tags": [
+        "Aerospace & Defense",
+        "Aerospace & Defense"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T02:07:09+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "RTX"
+    },
+    {
+      "id": "articulate",
+      "name": "Articulate",
+      "provider": "lever",
+      "board_token": "articulate",
+      "careers_url": "https://jobs.lever.co/articulate",
+      "industry_tags": [
+        "education"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "airtable",
+      "name": "Airtable",
+      "provider": "greenhouse",
+      "board_token": "airtable",
+      "careers_url": "https://job-boards.greenhouse.io/airtable",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "coalfire",
+      "name": "Coalfire",
+      "provider": "lever",
+      "board_token": "coalfire",
+      "careers_url": "https://jobs.lever.co/coalfire",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "d2l",
+      "name": "D2L",
+      "provider": "greenhouse",
+      "board_token": "d2l",
+      "careers_url": "https://job-boards.greenhouse.io/d2l",
+      "industry_tags": [
+        "education"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "beyondtrust",
+      "name": "BeyondTrust",
+      "provider": "greenhouse",
+      "board_token": "beyondtrust",
+      "careers_url": "https://job-boards.greenhouse.io/beyondtrust",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "provider": "greenhouse",
+      "board_token": "hubspotjobs",
+      "careers_url": "https://job-boards.greenhouse.io/hubspotjobs",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "fastly",
+      "name": "Fastly",
+      "provider": "greenhouse",
+      "board_token": "fastly",
+      "careers_url": "https://job-boards.greenhouse.io/fastly",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "provider": "greenhouse",
+      "board_token": "dropbox",
+      "careers_url": "https://job-boards.greenhouse.io/dropbox",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "tanium",
+      "name": "Tanium",
+      "provider": "greenhouse",
+      "board_token": "tanium",
+      "careers_url": "https://job-boards.greenhouse.io/tanium",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:04+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "asana",
+      "name": "Asana",
+      "provider": "greenhouse",
+      "board_token": "asana",
+      "careers_url": "https://job-boards.greenhouse.io/asana",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:04+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "twilio",
+      "name": "Twilio",
+      "provider": "greenhouse",
+      "board_token": "twilio",
+      "careers_url": "https://job-boards.greenhouse.io/twilio",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:04+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "box",
+      "name": "Box",
+      "provider": "greenhouse",
+      "board_token": "boxinc",
+      "careers_url": "https://job-boards.greenhouse.io/boxinc",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:04+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "nasdaq",
+      "name": "Nasdaq",
+      "provider": "workday",
+      "board_token": "nasdaq.wd1.myworkdayjobs.com/Global_External_Site",
+      "careers_url": "https://nasdaq.wd1.myworkdayjobs.com/en-US/Global_External_Site",
+      "industry_tags": [
+        "financial services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:05+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory.",
+      "revenue_directory_name": "Nasdaq"
+    },
+    {
+      "id": "synchrony_financial",
+      "name": "Synchrony Financial",
+      "provider": "workday",
+      "board_token": "synchronyfinancial.wd5.myworkdayjobs.com/Careers",
+      "careers_url": "https://synchronyfinancial.wd5.myworkdayjobs.com/en-US/Careers",
+      "industry_tags": [
+        "financial services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:06+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory.",
+      "revenue_directory_name": "Synchrony Financial"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "provider": "greenhouse",
+      "board_token": "figma",
+      "careers_url": "https://job-boards.greenhouse.io/figma",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:06+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "notion",
+      "name": "Notion",
+      "provider": "ashby",
+      "board_token": "notion",
+      "careers_url": "https://jobs.ashbyhq.com/notion",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:07+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "nationwide",
+      "name": "Nationwide",
+      "provider": "workday",
+      "board_token": "nationwide.wd1.myworkdayjobs.com/Nationwide_Career",
+      "careers_url": "https://nationwide.wd1.myworkdayjobs.com/en-US/Nationwide_Career",
+      "industry_tags": [
+        "insurance"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:15+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory.",
+      "revenue_directory_name": "Nationwide"
+    },
+    {
+      "id": "usaa",
+      "name": "USAA",
+      "provider": "workday",
+      "board_token": "usaa.wd1.myworkdayjobs.com/USAAJOBSWD",
+      "careers_url": "https://usaa.wd1.myworkdayjobs.com/en-US/USAAJOBSWD",
+      "industry_tags": [
+        "financial services"
+      ],
+      "enabled": true,
+      "directory_aliases": [
+        "United Services Automobile Assn."
+      ],
+      "connection_verified_at": "2026-12-22T16:48:16+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory.",
+      "revenue_directory_name": "United Services Automobile Assn."
+    },
+    {
+      "id": "canonical",
+      "name": "Canonical",
+      "provider": "greenhouse",
+      "board_token": "canonical",
+      "careers_url": "https://job-boards.greenhouse.io/canonical",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:16+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "mongodb",
+      "name": "MongoDB",
+      "provider": "greenhouse",
+      "board_token": "mongodb",
+      "careers_url": "https://job-boards.greenhouse.io/mongodb",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:18+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "provider": "greenhouse",
+      "board_token": "databricks",
+      "careers_url": "https://job-boards.greenhouse.io/databricks",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:20+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "accenture_federal_services",
+      "name": "Accenture Federal Services",
+      "provider": "greenhouse",
+      "board_token": "accenturefederalservices",
+      "careers_url": "https://job-boards.greenhouse.io/accenturefederalservices",
+      "industry_tags": [
+        "professional services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:48:21+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "cohere",
+      "name": "Cohere",
+      "provider": "ashby",
+      "board_token": "cohere",
+      "careers_url": "https://jobs.ashbyhq.com/cohere",
+      "industry_tags": [
+        "artificial intelligence"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:50:53+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "provider": "ashby",
+      "board_token": "perplexity",
+      "careers_url": "https://jobs.ashbyhq.com/perplexity",
+      "industry_tags": [
+        "artificial intelligence"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:50:54+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "snyk",
+      "name": "Snyk",
+      "provider": "ashby",
+      "board_token": "Snyk",
+      "careers_url": "https://jobs.ashbyhq.com/Snyk",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:50:54+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "miro",
+      "name": "Miro",
+      "provider": "greenhouse",
+      "board_token": "realtimeboardglobal",
+      "careers_url": "https://job-boards.greenhouse.io/realtimeboardglobal",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:51:10+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "instructure",
+      "name": "Instructure",
+      "provider": "ashby",
+      "board_token": "instructure",
+      "careers_url": "https://jobs.ashbyhq.com/instructure",
+      "industry_tags": [
+        "education"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-22T16:51:11+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "brilliant",
+      "name": "Brilliant",
+      "provider": "lever",
+      "board_token": "brilliant",
+      "careers_url": "https://jobs.lever.co/brilliant",
+      "industry_tags": [
+        "education technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:52+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "autodesk",
+      "name": "Autodesk",
+      "provider": "workday",
+      "board_token": "autodesk.wd1.myworkdayjobs.com/Ext",
+      "careers_url": "https://autodesk.wd1.myworkdayjobs.com/en-US/Ext",
+      "industry_tags": [
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "apiiro",
+      "name": "Apiiro",
+      "provider": "greenhouse",
+      "board_token": "apiiro",
+      "careers_url": "https://job-boards.greenhouse.io/apiiro",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "khan_academy",
+      "name": "Khan Academy",
+      "provider": "greenhouse",
+      "board_token": "khanacademy",
+      "careers_url": "https://job-boards.greenhouse.io/khanacademy",
+      "industry_tags": [
+        "education technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "cockroach_labs",
+      "name": "Cockroach Labs",
+      "provider": "greenhouse",
+      "board_token": "cockroachlabs",
+      "careers_url": "https://job-boards.greenhouse.io/cockroachlabs",
+      "industry_tags": [
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "codepath",
+      "name": "CodePath",
+      "provider": "greenhouse",
+      "board_token": "codepath",
+      "careers_url": "https://job-boards.greenhouse.io/codepath",
+      "industry_tags": [
+        "education technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "orca_security",
+      "name": "Orca Security",
+      "provider": "greenhouse",
+      "board_token": "orcasecurity",
+      "careers_url": "https://job-boards.greenhouse.io/orcasecurity",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "udacity",
+      "name": "Udacity",
+      "provider": "greenhouse",
+      "board_token": "udacity",
+      "careers_url": "https://job-boards.greenhouse.io/udacity",
+      "industry_tags": [
+        "education technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "nozomi_networks",
+      "name": "Nozomi Networks",
+      "provider": "greenhouse",
+      "board_token": "nozominetworks",
+      "careers_url": "https://job-boards.greenhouse.io/nozominetworks",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "replit",
+      "name": "Replit",
+      "provider": "ashby",
+      "board_token": "replit",
+      "careers_url": "https://jobs.ashbyhq.com/replit",
+      "industry_tags": [
+        "artificial intelligence"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:55+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "linear",
+      "name": "Linear",
+      "provider": "ashby",
+      "board_token": "linear",
+      "careers_url": "https://jobs.ashbyhq.com/linear",
+      "industry_tags": [
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:56+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "new_relic",
+      "name": "New Relic",
+      "provider": "greenhouse",
+      "board_token": "newrelic",
+      "careers_url": "https://job-boards.greenhouse.io/newrelic",
+      "industry_tags": [
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:56+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "pagerduty",
+      "name": "PagerDuty",
+      "provider": "greenhouse",
+      "board_token": "pagerduty",
+      "careers_url": "https://job-boards.greenhouse.io/pagerduty",
+      "industry_tags": [
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:26:56+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "zoom_communications",
+      "name": "Zoom Communications",
+      "provider": "workday",
+      "board_token": "zoom.wd5.myworkdayjobs.com/Zoom",
+      "careers_url": "https://zoom.wd5.myworkdayjobs.com/en-US/Zoom",
+      "industry_tags": [
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:00+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "knowbe4",
+      "name": "KnowBe4",
+      "provider": "greenhouse",
+      "board_token": "knowbe4",
+      "careers_url": "https://job-boards.greenhouse.io/knowbe4",
+      "industry_tags": [
+        "security education"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:00+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "instacart",
+      "name": "Instacart",
+      "provider": "greenhouse",
+      "board_token": "instacart",
+      "careers_url": "https://job-boards.greenhouse.io/instacart",
+      "industry_tags": [
+        "retail technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:00+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "dragos",
+      "name": "Dragos",
+      "provider": "greenhouse",
+      "board_token": "dragos",
+      "careers_url": "https://job-boards.greenhouse.io/dragos",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:01+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "sofi",
+      "name": "SoFi",
+      "provider": "greenhouse",
+      "board_token": "sofi",
+      "careers_url": "https://job-boards.greenhouse.io/sofi",
+      "industry_tags": [
+        "financial technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:01+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "provider": "ashby",
+      "board_token": "langchain",
+      "careers_url": "https://jobs.ashbyhq.com/langchain",
+      "industry_tags": [
+        "artificial intelligence"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:01+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "sonar",
+      "name": "Sonar",
+      "provider": "lever",
+      "board_token": "sonarsource",
+      "careers_url": "https://jobs.lever.co/sonarsource",
+      "industry_tags": [
+        "software quality"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:01+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "pinterest",
+      "name": "Pinterest",
+      "provider": "greenhouse",
+      "board_token": "pinterest",
+      "careers_url": "https://job-boards.greenhouse.io/pinterest",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:01+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "netskope",
+      "name": "Netskope",
+      "provider": "greenhouse",
+      "board_token": "netskope",
+      "careers_url": "https://job-boards.greenhouse.io/netskope",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:02+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "lyft",
+      "name": "Lyft",
+      "provider": "greenhouse",
+      "board_token": "lyft",
+      "careers_url": "https://job-boards.greenhouse.io/lyft",
+      "industry_tags": [
+        "transportation technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:02+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "reddit",
+      "name": "Reddit",
+      "provider": "greenhouse",
+      "board_token": "reddit",
+      "careers_url": "https://job-boards.greenhouse.io/reddit",
+      "industry_tags": [
+        "technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:02+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "fivetran",
+      "name": "Fivetran",
+      "provider": "greenhouse",
+      "board_token": "fivetran",
+      "careers_url": "https://job-boards.greenhouse.io/fivetran",
+      "industry_tags": [
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:02+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "ramp",
+      "name": "Ramp",
+      "provider": "ashby",
+      "board_token": "ramp",
+      "careers_url": "https://jobs.ashbyhq.com/ramp",
+      "industry_tags": [
+        "financial technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "affirm",
+      "name": "Affirm",
+      "provider": "greenhouse",
+      "board_token": "affirm",
+      "careers_url": "https://job-boards.greenhouse.io/affirm",
+      "industry_tags": [
+        "financial technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:03+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "robinhood",
+      "name": "Robinhood",
+      "provider": "greenhouse",
+      "board_token": "robinhood",
+      "careers_url": "https://job-boards.greenhouse.io/robinhood",
+      "industry_tags": [
+        "financial technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:04+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "coinbase",
+      "name": "Coinbase",
+      "provider": "greenhouse",
+      "board_token": "coinbase",
+      "careers_url": "https://job-boards.greenhouse.io/coinbase",
+      "industry_tags": [
+        "financial technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:04+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "snowflake",
+      "name": "Snowflake",
+      "provider": "ashby",
+      "board_token": "snowflake",
+      "careers_url": "https://jobs.ashbyhq.com/snowflake",
+      "industry_tags": [
+        "enterprise software"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:04+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "general_motors",
+      "name": "General Motors",
+      "provider": "workday",
+      "board_token": "generalmotors.wd5.myworkdayjobs.com/Careers_GM",
+      "careers_url": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM",
+      "industry_tags": [
+        "automotive"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:36+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory.",
+      "revenue_directory_name": "General Motors"
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "provider": "greenhouse",
+      "board_token": "stripe",
+      "careers_url": "https://job-boards.greenhouse.io/stripe",
+      "industry_tags": [
+        "financial technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:27:36+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "kbr",
+      "name": "KBR",
+      "provider": "workday",
+      "board_token": "kbr.wd5.myworkdayjobs.com/KBR_Careers",
+      "careers_url": "https://kbr.wd5.myworkdayjobs.com/en-US/KBR_Careers",
+      "industry_tags": [
+        "engineering and defense"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:28:24+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory.",
+      "revenue_directory_name": "KBR"
+    },
+    {
+      "id": "general_dynamics_information_technology",
+      "name": "General Dynamics Information Technology",
+      "provider": "workday",
+      "board_token": "gdit.wd5.myworkdayjobs.com/External_Career_Site",
+      "careers_url": "https://gdit.wd5.myworkdayjobs.com/en-US/External_Career_Site",
+      "industry_tags": [
+        "government technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:29:31+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "danaher",
+      "name": "Danaher",
+      "provider": "workday",
+      "board_token": "danaher.wd1.myworkdayjobs.com/DanaherJobs",
+      "careers_url": "https://danaher.wd1.myworkdayjobs.com/en-US/DanaherJobs",
+      "industry_tags": [
+        "healthcare technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:30:48+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory.",
+      "revenue_directory_name": "Danaher"
+    },
+    {
+      "id": "caci_international",
+      "name": "CACI International",
+      "provider": "workday",
+      "board_token": "caci.wd1.myworkdayjobs.com/External",
+      "careers_url": "https://caci.wd1.myworkdayjobs.com/en-US/External",
+      "industry_tags": [
+        "government technology"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:32:15+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory.",
+      "revenue_directory_name": "CACI International"
+    },
+    {
+      "id": "semgrep",
+      "name": "Semgrep",
+      "provider": "ashby",
+      "board_token": "semgrep",
+      "careers_url": "https://jobs.ashbyhq.com/semgrep",
+      "industry_tags": [
+        "cybersecurity"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:28:58+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "immersive",
+      "name": "Immersive",
+      "provider": "ashby",
+      "board_token": "immersivelabs",
+      "careers_url": "https://jobs.ashbyhq.com/immersivelabs",
+      "industry_tags": [
+        "security education"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-23T00:28:58+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; only explicitly matched names link to the loaded revenue directory."
+    },
+    {
+      "id": "red_hat",
+      "name": "Red Hat",
+      "provider": "workday",
+      "board_token": "redhat.wd5.myworkdayjobs.com/jobs",
+      "careers_url": "https://redhat.wd5.myworkdayjobs.com/jobs/",
+      "industry_tags": [
+        "enterprise software",
+        "cloud infrastructure"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-24T19:18:09+00:00",
+      "verification": "Official Red Hat careers page links to this exact lowercase jobs board. Public pagination, stable requisition URLs and a sample full description verified. Red Hat is not treated as a separate Fortune 500 company or mapped to IBM."
+    },
+    {
+      "id": "freddie_mac",
+      "name": "Freddie Mac",
+      "provider": "workday",
+      "board_token": "freddiemac.wd5.myworkdayjobs.com/External",
+      "careers_url": "https://freddiemac.wd5.myworkdayjobs.com/en-US/External",
+      "industry_tags": [
+        "Financials",
+        "Diversified Financials"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T02:53:05+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Freddie Mac"
+    },
+    {
+      "id": "ebay",
+      "name": "Ebay",
+      "provider": "workday",
+      "board_token": "ebay.wd5.myworkdayjobs.com/apply",
+      "careers_url": "https://ebay.wd5.myworkdayjobs.com/en-US/apply",
+      "industry_tags": [
+        "Technology",
+        "Internet Services and Retailing"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T02:53:19+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Ebay"
+    },
+    {
+      "id": "allstate",
+      "name": "Allstate",
+      "provider": "workday",
+      "board_token": "allstate.wd5.myworkdayjobs.com/allstate_careers",
+      "careers_url": "https://allstate.wd5.myworkdayjobs.com/en-US/allstate_careers",
+      "industry_tags": [
+        "Financials",
+        "Insurance: Property and Casualty (Stock)"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T02:53:26+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Allstate"
+    },
+    {
+      "id": "citigroup",
+      "name": "Citigroup",
+      "provider": "workday",
+      "board_token": "citi.wd5.myworkdayjobs.com/2",
+      "careers_url": "https://citi.wd5.myworkdayjobs.com/en-US/2",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T02:56:35+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Citigroup"
+    },
+    {
+      "id": "walt_disney",
+      "name": "Walt Disney",
+      "provider": "workday",
+      "board_token": "disney.wd5.myworkdayjobs.com/disneycareer",
+      "careers_url": "https://disney.wd5.myworkdayjobs.com/en-US/disneycareer",
+      "industry_tags": [
+        "Media",
+        "Entertainment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T02:53:02+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Walt Disney"
+    },
+    {
+      "id": "rockwell_automation",
+      "name": "Rockwell Automation",
+      "provider": "workday",
+      "board_token": "rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation",
+      "careers_url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation",
+      "industry_tags": [
+        "Industrials",
+        "Electronics, Electrical Equip."
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T02:57:43+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Rockwell Automation"
+    },
+    {
+      "id": "centene",
+      "name": "Centene",
+      "provider": "workday",
+      "board_token": "centene.wd5.myworkdayjobs.com/Centene_External",
+      "careers_url": "https://centene.wd5.myworkdayjobs.com/en-US/Centene_External",
+      "industry_tags": [
+        "Health Care",
+        "Health Care: Insurance and Managed Care"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T02:57:40+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Centene"
+    },
+    {
+      "id": "u_s_bancorp",
+      "name": "U.S. Bancorp",
+      "provider": "workday",
+      "board_token": "usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
+      "careers_url": "https://usbank.wd1.myworkdayjobs.com/en-US/US_Bank_Careers",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:51:05+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "U.S. Bancorp"
+    },
+    {
+      "id": "northern_trust",
+      "name": "Northern Trust",
+      "provider": "workday",
+      "board_token": "ntrs.wd1.myworkdayjobs.com/northerntrust",
+      "careers_url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:51:29+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Northern Trust"
+    },
+    {
+      "id": "truist_financial",
+      "name": "Truist Financial",
+      "provider": "workday",
+      "board_token": "truist.wd1.myworkdayjobs.com/Careers",
+      "careers_url": "https://truist.wd1.myworkdayjobs.com/en-US/Careers",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:50:49+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Truist Financial"
+    },
+    {
+      "id": "state_street",
+      "name": "State Street",
+      "provider": "workday",
+      "board_token": "statestreet.wd1.myworkdayjobs.com/Global",
+      "careers_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:50:21+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "State Street"
+    },
+    {
+      "id": "pnc_financial_services_group",
+      "name": "PNC Financial Services Group",
+      "provider": "workday",
+      "board_token": "pnc.wd5.myworkdayjobs.com/External",
+      "careers_url": "https://pnc.wd5.myworkdayjobs.com/en-US/External",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:53:35+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "PNC Financial Services Group"
+    },
+    {
+      "id": "hartford_insurance_group",
+      "name": "Hartford Insurance Group",
+      "provider": "workday",
+      "board_token": "thehartford.wd5.myworkdayjobs.com/Careers_External",
+      "careers_url": "https://thehartford.wd5.myworkdayjobs.com/en-US/Careers_External",
+      "industry_tags": [
+        "Financials",
+        "Insurance: Property and Casualty (Stock)"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:49:05+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Hartford Insurance Group"
+    },
+    {
+      "id": "regions_financial",
+      "name": "Regions Financial",
+      "provider": "workday",
+      "board_token": "regions.wd5.myworkdayjobs.com/Regions_Careers",
+      "careers_url": "https://regions.wd5.myworkdayjobs.com/en-US/Regions_Careers",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:49:31+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Regions Financial"
+    },
+    {
+      "id": "keycorp",
+      "name": "KeyCorp",
+      "provider": "workday",
+      "board_token": "keybank.wd5.myworkdayjobs.com/External_Career_Site",
+      "careers_url": "https://keybank.wd5.myworkdayjobs.com/en-US/External_Career_Site",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:49:57+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "KeyCorp"
+    },
+    {
+      "id": "fidelity_national_information_fis",
+      "name": "Fidelity National Information (FIS)",
+      "provider": "workday",
+      "board_token": "fis.wd5.myworkdayjobs.com/SearchJobs",
+      "careers_url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs",
+      "industry_tags": [
+        "Business Services",
+        "Financial Data Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:49:17+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Fidelity National Information (FIS)"
+    },
+    {
+      "id": "ally_financial",
+      "name": "Ally Financial",
+      "provider": "workday",
+      "board_token": "ally.wd1.myworkdayjobs.com/Ally",
+      "careers_url": "https://ally.wd1.myworkdayjobs.com/en-US/Ally",
+      "industry_tags": [
+        "Financials",
+        "Diversified Financials"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T04:50:51+00:00",
+      "verification": "Public reported pagination, stable posting URLs and a sample full description checked; exact loaded revenue-directory company name matched.",
+      "revenue_directory_name": "Ally Financial"
+    },
+    {
+      "id": "arrow_electronics",
+      "name": "Arrow Electronics",
+      "provider": "workday",
+      "board_token": "arrow.wd1.myworkdayjobs.com/AC",
+      "careers_url": "https://arrow.wd1.myworkdayjobs.com/en-US/AC",
+      "industry_tags": [
+        "Wholesalers",
+        "Wholesalers: Electronics and Office Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:03:55+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Arrow Electronics"
+    },
+    {
+      "id": "unum_group",
+      "name": "Unum Group",
+      "provider": "workday",
+      "board_token": "unum.wd1.myworkdayjobs.com/External",
+      "careers_url": "https://unum.wd1.myworkdayjobs.com/en-US/External",
+      "industry_tags": [
+        "Financials",
+        "Insurance: Life, Health (stock)"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:03:27+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Unum Group"
+    },
+    {
+      "id": "intuitive_surgical",
+      "name": "Intuitive Surgical",
+      "provider": "smartrecruiters",
+      "board_token": "intuitive",
+      "careers_url": "https://careers.smartrecruiters.com/intuitive",
+      "industry_tags": [
+        "Health Care",
+        "Medical Products and Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:12:04+00:00",
+      "verification": "Anonymous public SmartRecruiters index pagination, stable job identities, first-page consistency, published company name and one matching active/public full description verified.",
+      "revenue_directory_name": "Intuitive Surgical"
+    },
+    {
+      "id": "western_digital",
+      "name": "Western Digital",
+      "provider": "smartrecruiters",
+      "board_token": "westerndigital",
+      "careers_url": "https://careers.smartrecruiters.com/westerndigital",
+      "industry_tags": [
+        "Technology",
+        "Computers, Office Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:11:53+00:00",
+      "verification": "Anonymous public SmartRecruiters index pagination, stable job identities, first-page consistency, published company name and one matching active/public full description verified.",
+      "revenue_directory_name": "Western Digital"
+    },
+    {
+      "id": "arista_networks",
+      "name": "Arista Networks",
+      "provider": "smartrecruiters",
+      "board_token": "aristanetworks",
+      "careers_url": "https://careers.smartrecruiters.com/aristanetworks",
+      "industry_tags": [
+        "Technology",
+        "Network and Other Communications Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:12:08+00:00",
+      "verification": "Anonymous public SmartRecruiters index pagination, stable job identities, first-page consistency, published company name and one matching active/public full description verified.",
+      "revenue_directory_name": "Arista Networks"
+    },
+    {
+      "id": "abbvie",
+      "name": "AbbVie",
+      "provider": "smartrecruiters",
+      "board_token": "abbvie",
+      "careers_url": "https://careers.smartrecruiters.com/abbvie",
+      "industry_tags": [
+        "Health Care",
+        "Pharmaceuticals"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:12:12+00:00",
+      "verification": "Anonymous public SmartRecruiters index pagination, stable job identities, first-page consistency, published company name and one matching active/public full description verified.",
+      "revenue_directory_name": "AbbVie"
+    },
+    {
+      "id": "sonic_automotive",
+      "name": "Sonic Automotive",
+      "provider": "smartrecruiters",
+      "board_token": "sonicautomotive",
+      "careers_url": "https://careers.smartrecruiters.com/sonicautomotive",
+      "industry_tags": [
+        "Retailing",
+        "Automotive Retailing, Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:12:14+00:00",
+      "verification": "Anonymous public SmartRecruiters index pagination, stable job identities, first-page consistency, published company name and one matching active/public full description verified.",
+      "revenue_directory_name": "Sonic Automotive"
+    },
+    {
+      "id": "expeditors_intl_of_washington",
+      "name": "Expeditors Intl. of Washington",
+      "provider": "smartrecruiters",
+      "board_token": "expeditors",
+      "careers_url": "https://careers.smartrecruiters.com/expeditors",
+      "industry_tags": [
+        "Transportation",
+        "Transportation and Logistics"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:12:20+00:00",
+      "verification": "Anonymous public SmartRecruiters index pagination, stable job identities, first-page consistency, published company name and one matching active/public full description verified.",
+      "revenue_directory_name": "Expeditors Intl. of Washington"
+    },
+    {
+      "id": "avery_dennison",
+      "name": "Avery Dennison",
+      "provider": "smartrecruiters",
+      "board_token": "averydennison",
+      "careers_url": "https://careers.smartrecruiters.com/averydennison",
+      "industry_tags": [
+        "Materials",
+        "Packaging, Containers"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:12:21+00:00",
+      "verification": "Anonymous public SmartRecruiters index pagination, stable job identities, first-page consistency, published company name and one matching active/public full description verified.",
+      "revenue_directory_name": "Avery Dennison"
+    },
+    {
+      "id": "aecom",
+      "name": "AECOM",
+      "provider": "smartrecruiters",
+      "board_token": "aecom2",
+      "careers_url": "https://careers.smartrecruiters.com/aecom2",
+      "industry_tags": [
+        "Engineering & Construction",
+        "Engineering & Construction"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:12:53+00:00",
+      "verification": "Anonymous public SmartRecruiters index pagination, stable job identities, first-page consistency, published company name and one matching active/public full description verified.",
+      "revenue_directory_name": "AECOM"
+    },
+    {
+      "id": "honeywell_technologies",
+      "name": "Honeywell Technologies",
+      "provider": "oracle",
+      "board_token": "ibqbjb.fa.ocs.oraclecloud.com/Honeywell",
+      "careers_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell",
+      "industry_tags": [
+        "Industrials",
+        "Industrial Machinery"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:30+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Honeywell Technologies"
+    },
+    {
+      "id": "emerson_electric",
+      "name": "Emerson Electric",
+      "provider": "oracle",
+      "board_token": "hdjq.fa.us2.oraclecloud.com/CX_1",
+      "careers_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Industrials",
+        "Industrial Machinery"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:23:47+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Emerson Electric"
+    },
+    {
+      "id": "ford_motor",
+      "name": "Ford Motor",
+      "provider": "oracle",
+      "board_token": "efds.fa.em5.oraclecloud.com/CX_1",
+      "careers_url": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Motor Vehicles & Parts",
+        "Motor Vehicles & Parts"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:24:03+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Ford Motor"
+    },
+    {
+      "id": "cummins",
+      "name": "Cummins",
+      "provider": "oracle",
+      "board_token": "fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+      "careers_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Industrials",
+        "Industrial Machinery"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:24:30+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Cummins"
+    },
+    {
+      "id": "macy_s",
+      "name": "Macy's",
+      "provider": "oracle",
+      "board_token": "ebwh.fa.us2.oraclecloud.com/CX_1001",
+      "careers_url": "https://ebwh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+      "industry_tags": [
+        "Retailing",
+        "General Merchandisers"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:46+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Macy's"
+    },
+    {
+      "id": "sherwin_williams",
+      "name": "Sherwin-Williams",
+      "provider": "oracle",
+      "board_token": "ejhp.fa.us6.oraclecloud.com/CX_2",
+      "careers_url": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2",
+      "industry_tags": [
+        "Chemicals",
+        "Chemicals"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:24:36+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Sherwin-Williams"
+    },
+    {
+      "id": "wesco_international",
+      "name": "WESCO International",
+      "provider": "oracle",
+      "board_token": "eklm.fa.us2.oraclecloud.com/CX",
+      "careers_url": "https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+      "industry_tags": [
+        "Wholesalers",
+        "Wholesalers: Diversified"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:24:56+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "WESCO International"
+    },
+    {
+      "id": "quest_diagnostics",
+      "name": "Quest Diagnostics",
+      "provider": "oracle",
+      "board_token": "hdox.fa.us6.oraclecloud.com/CX_1",
+      "careers_url": "https://hdox.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Health Care",
+        "Health Care: Pharmacy and Other Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:24:59+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Quest Diagnostics"
+    },
+    {
+      "id": "vertiv_holdings",
+      "name": "Vertiv Holdings",
+      "provider": "oracle",
+      "board_token": "egup.fa.us2.oraclecloud.com/CX",
+      "careers_url": "https://egup.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+      "industry_tags": [
+        "Industrials",
+        "Electronics, Electrical Equip."
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:25:22+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Vertiv Holdings"
+    },
+    {
+      "id": "markel_group",
+      "name": "Markel Group",
+      "provider": "workday",
+      "board_token": "markelcorp.wd5.myworkdayjobs.com/GlobalCareers",
+      "careers_url": "https://markelcorp.wd5.myworkdayjobs.com/en-US/GlobalCareers",
+      "industry_tags": [
+        "Financials",
+        "Insurance: Property and Casualty (Stock)"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:25:30+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Markel Group"
+    },
+    {
+      "id": "republic_services",
+      "name": "Republic Services",
+      "provider": "workday",
+      "board_token": "republic.wd5.myworkdayjobs.com/Republic",
+      "careers_url": "https://republic.wd5.myworkdayjobs.com/en-US/Republic",
+      "industry_tags": [
+        "Business Services",
+        "Waste Management"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:26:19+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Republic Services"
+    },
+    {
+      "id": "marsh_mclennan",
+      "name": "Marsh & McLennan",
+      "provider": "workday",
+      "board_token": "mmc.wd1.myworkdayjobs.com/MMC",
+      "careers_url": "https://mmc.wd1.myworkdayjobs.com/en-US/MMC",
+      "industry_tags": [
+        "Financials",
+        "Diversified Financials"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:24+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Marsh & McLennan"
+    },
+    {
+      "id": "jefferies_financial_group",
+      "name": "Jefferies Financial Group",
+      "provider": "oracle",
+      "board_token": "hdid.fa.us2.oraclecloud.com/CX_1",
+      "careers_url": "https://hdid.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Financials",
+        "Diversified Financials"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:26:51+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Jefferies Financial Group"
+    },
+    {
+      "id": "molina_healthcare",
+      "name": "Molina Healthcare",
+      "provider": "oracle",
+      "board_token": "hckd.fa.us2.oraclecloud.com/CX_1",
+      "careers_url": "https://hckd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Health Care",
+        "Health Care: Insurance and Managed Care"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:26:58+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Molina Healthcare"
+    },
+    {
+      "id": "goldman_sachs_group",
+      "name": "Goldman Sachs Group",
+      "provider": "oracle",
+      "board_token": "hdpc.fa.us2.oraclecloud.com/LateralHiring",
+      "careers_url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:04+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Goldman Sachs Group"
+    },
+    {
+      "id": "nov",
+      "name": "NOV",
+      "provider": "oracle",
+      "board_token": "egay.fa.us6.oraclecloud.com/CX_4001",
+      "careers_url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001",
+      "industry_tags": [
+        "Energy",
+        "Oil and Gas Equipment, Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:21+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "NOV"
+    },
+    {
+      "id": "resideo_technologies",
+      "name": "Resideo Technologies",
+      "provider": "oracle",
+      "board_token": "ehtl.fa.us6.oraclecloud.com/CX",
+      "careers_url": "https://ehtl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+      "industry_tags": [
+        "Materials",
+        "Building Materials, Glass"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:24+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Resideo Technologies"
+    },
+    {
+      "id": "hormel_foods",
+      "name": "Hormel Foods",
+      "provider": "oracle",
+      "board_token": "ekkh.fa.us2.oraclecloud.com/CX_2002",
+      "careers_url": "https://ekkh.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002",
+      "industry_tags": [
+        "Food, Beverages & Tobacco",
+        "Food Consumer Products"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:27+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Hormel Foods"
+    },
+    {
+      "id": "abm_industries",
+      "name": "ABM Industries",
+      "provider": "oracle",
+      "board_token": "eiqg.fa.us2.oraclecloud.com/CX_1001",
+      "careers_url": "https://eiqg.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+      "industry_tags": [
+        "Business Services",
+        "Diversified Outsourcing Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:40+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "ABM Industries"
+    },
+    {
+      "id": "williams_sonoma",
+      "name": "Williams-Sonoma",
+      "provider": "oracle",
+      "board_token": "ehac.fa.us6.oraclecloud.com/CX_1",
+      "careers_url": "https://ehac.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Retailing",
+        "Specialty Retailers: Other"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:42+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Williams-Sonoma"
+    },
+    {
+      "id": "consolidated_edison",
+      "name": "Consolidated Edison",
+      "provider": "oracle",
+      "board_token": "ejcu.fa.us6.oraclecloud.com/CX_1035",
+      "careers_url": "https://ejcu.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1035",
+      "industry_tags": [
+        "Energy",
+        "Utilities: Gas and Electric"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:27:45+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Consolidated Edison"
+    },
+    {
+      "id": "hilton_worldwide_holdings",
+      "name": "Hilton Worldwide Holdings",
+      "provider": "oracle",
+      "board_token": "efet.fa.us2.oraclecloud.com/CX_1009",
+      "careers_url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009",
+      "industry_tags": [
+        "Hotels, Restaurants & Leisure",
+        "Hotels, Casinos, Resorts"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:28:52+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Hilton Worldwide Holdings"
+    },
+    {
+      "id": "news_corp",
+      "name": "News Corp.",
+      "provider": "workday",
+      "board_token": "dowjones.wd1.myworkdayjobs.com/News_Corp_Careers",
+      "careers_url": "https://dowjones.wd1.myworkdayjobs.com/en-US/News_Corp_Careers",
+      "industry_tags": [
+        "Media",
+        "Entertainment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:29:21+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "News Corp."
+    },
+    {
+      "id": "duke_energy",
+      "name": "Duke Energy",
+      "provider": "workday",
+      "board_token": "dukeenergy.wd1.myworkdayjobs.com/Search",
+      "careers_url": "https://dukeenergy.wd1.myworkdayjobs.com/en-US/Search",
+      "industry_tags": [
+        "Energy",
+        "Utilities: Gas and Electric"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:29:24+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Duke Energy"
+    },
+    {
+      "id": "c_h_robinson_worldwide",
+      "name": "C.H. Robinson Worldwide",
+      "provider": "workday",
+      "board_token": "chrobinson.wd5.myworkdayjobs.com/chrobinson",
+      "careers_url": "https://chrobinson.wd5.myworkdayjobs.com/en-US/chrobinson",
+      "industry_tags": [
+        "Transportation",
+        "Transportation and Logistics"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:29:27+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "C.H. Robinson Worldwide"
+    },
+    {
+      "id": "conagra_brands",
+      "name": "Conagra Brands",
+      "provider": "workday",
+      "board_token": "conagrabrands.wd1.myworkdayjobs.com/Careers_US",
+      "careers_url": "https://conagrabrands.wd1.myworkdayjobs.com/en-US/Careers_US",
+      "industry_tags": [
+        "Food, Beverages & Tobacco",
+        "Food Consumer Products"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:29:35+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Conagra Brands"
+    },
+    {
+      "id": "stanley_black_decker",
+      "name": "Stanley Black & Decker",
+      "provider": "workday",
+      "board_token": "sbdinc.wd1.myworkdayjobs.com/Stanley_Black_Decker_Career_Site",
+      "careers_url": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site",
+      "industry_tags": [
+        "Industrials",
+        "Industrial Machinery"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:29:51+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Stanley Black & Decker"
+    },
+    {
+      "id": "comcast",
+      "name": "Comcast",
+      "provider": "workday",
+      "board_token": "comcast.wd115.myworkdayjobs.com/Comcast_Careers",
+      "careers_url": "https://comcast.wd115.myworkdayjobs.com/en-US/Comcast_Careers",
+      "industry_tags": [
+        "Telecommunications",
+        "Telecommunications"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:29:55+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Comcast"
+    },
+    {
+      "id": "concentrix",
+      "name": "Concentrix",
+      "provider": "workday",
+      "board_token": "cnx.wd1.myworkdayjobs.com/external_global",
+      "careers_url": "https://cnx.wd1.myworkdayjobs.com/en-US/external_global",
+      "industry_tags": [
+        "Technology",
+        "Information Technology Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:30:57+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Concentrix"
+    },
+    {
+      "id": "yum_brands",
+      "name": "Yum Brands",
+      "provider": "oracle",
+      "board_token": "eczd.fa.us2.oraclecloud.com/CX_1",
+      "careers_url": "https://eczd.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Hotels, Restaurants & Leisure",
+        "Food Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:30:19+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Yum Brands"
+    },
+    {
+      "id": "american_tower",
+      "name": "American Tower",
+      "provider": "oracle",
+      "board_token": "hdsn.fa.us6.oraclecloud.com/CX_1",
+      "careers_url": "https://hdsn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Financials",
+        "Real estate"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:30:21+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "American Tower"
+    },
+    {
+      "id": "caesars_entertainment",
+      "name": "Caesars Entertainment",
+      "provider": "oracle",
+      "board_token": "edmn.fa.us2.oraclecloud.com/CX_1",
+      "careers_url": "https://edmn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Hotels, Restaurants & Leisure",
+        "Hotels, Casinos, Resorts"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:30:36+00:00",
+      "verification": "Public external career board identified from employer postings. Anonymous listing pagination, stable requisition identities, first-page consistency and one matching full public description verified.",
+      "revenue_directory_name": "Caesars Entertainment"
+    },
+    {
+      "id": "coupang",
+      "name": "Coupang",
+      "provider": "greenhouse",
+      "board_token": "coupang",
+      "careers_url": "https://job-boards.greenhouse.io/coupang",
+      "industry_tags": [
+        "Retailing",
+        "Internet Services and Retailing"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:30:32+00:00",
+      "verification": "Official public career board, complete advertised listing window, stable posting identities and a matching full description verified. SmartRecruiters also passes first-page consistency and active/public company identity checks.",
+      "revenue_directory_name": "Coupang"
+    },
+    {
+      "id": "oscar_health",
+      "name": "Oscar Health",
+      "provider": "greenhouse",
+      "board_token": "oscar",
+      "careers_url": "https://job-boards.greenhouse.io/oscar",
+      "industry_tags": [
+        "Health Care",
+        "Health Care: Insurance and Managed Care"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:30:32+00:00",
+      "verification": "Official public career board, complete advertised listing window, stable posting identities and a matching full description verified. SmartRecruiters also passes first-page consistency and active/public company identity checks.",
+      "revenue_directory_name": "Oscar Health"
+    },
+    {
+      "id": "assurant",
+      "name": "Assurant",
+      "provider": "workday",
+      "board_token": "assurant.wd1.myworkdayjobs.com/Assurant_Careers",
+      "careers_url": "https://assurant.wd1.myworkdayjobs.com/en-US/Assurant_Careers",
+      "industry_tags": [
+        "Financials",
+        "Insurance: Property and Casualty (Stock)"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:32:03+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Assurant"
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "provider": "workday",
+      "board_token": "fox.wd1.myworkdayjobs.com/Domestic",
+      "careers_url": "https://fox.wd1.myworkdayjobs.com/en-US/Domestic",
+      "industry_tags": [
+        "Media",
+        "Entertainment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:32:13+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Fox"
+    },
+    {
+      "id": "s_p_global",
+      "name": "S&P Global",
+      "provider": "workday",
+      "board_token": "spgi.wd5.myworkdayjobs.com/SPGI_Careers",
+      "careers_url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers",
+      "industry_tags": [
+        "Business Services",
+        "Financial Data Services"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:32:19+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "S&P Global"
+    },
+    {
+      "id": "m_t_bank",
+      "name": "M&T Bank",
+      "provider": "workday",
+      "board_token": "mtb.wd5.myworkdayjobs.com/MTB",
+      "careers_url": "https://mtb.wd5.myworkdayjobs.com/en-US/MTB",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:32:39+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "M&T Bank"
+    },
+    {
+      "id": "huntington_bancshares",
+      "name": "Huntington Bancshares",
+      "provider": "workday",
+      "board_token": "huntington.wd12.myworkdayjobs.com/HNBcareers",
+      "careers_url": "https://huntington.wd12.myworkdayjobs.com/en-US/HNBcareers",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:32:43+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Huntington Bancshares"
+    },
+    {
+      "id": "fifth_third_bancorp",
+      "name": "Fifth Third Bancorp",
+      "provider": "workday",
+      "board_token": "fifththird.wd5.myworkdayjobs.com/53careers",
+      "careers_url": "https://fifththird.wd5.myworkdayjobs.com/en-US/53careers",
+      "industry_tags": [
+        "Financials",
+        "Commercial Banks"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:33:10+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "Fifth Third Bancorp"
+    },
+    {
+      "id": "kla",
+      "name": "KLA",
+      "provider": "workday",
+      "board_token": "kla.wd1.myworkdayjobs.com/Search",
+      "careers_url": "https://kla.wd1.myworkdayjobs.com/en-US/Search",
+      "industry_tags": [
+        "Technology",
+        "Semiconductors and Other Electronic Components"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-25T05:33:24+00:00",
+      "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
+      "revenue_directory_name": "KLA"
+    }
+  ]
+}
