@@ -8,7 +8,7 @@ A local job-search utility for reviewing employer-published jobs, preparing appl
 
 ## Download the Windows pilot
 
-**[Download ExhibitExcellence for Windows — v0.1.1-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.1-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.1-pilot)
+**[Download ExhibitExcellence for Windows — v0.1.4-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.4-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.4-pilot)
 
 The application ZIP contains the Python source, launchers, employer configuration and user instructions needed to run the utility on your own computer. The website repository’s automatic Source code archives contain the website. A fresh application copy includes no creator resumes, API keys or application history. Free for personal job searches and free community assistance under the project license. No resale or commercial use without written permission. Third-party terms remain separate.
 
@@ -25,7 +25,7 @@ Employer feeds, job review, application tracking and reopening saved resume revi
 
 ## Install and launch
 
-1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.1-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
+1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.4-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
 2. Install Python if needed. Python 3.12 is the tested version. Enable **Add Python to PATH** and check `python --version` in a new PowerShell window.
 3. Double-click **Install-Pilot.cmd**. It creates a `.venv` in the application folder and installs required packages there.
 4. For formatted PDFs, also run **Install-PDF-Support.cmd**. DOCX-to-PDF exports require Microsoft Word desktop. The optional PDF library retains its own terms; the project license does not clear the unresolved PyMuPDF combined-work question.
@@ -91,3 +91,9 @@ Keep a protected backup of `private/`. Before updating, stop the utility and bac
 [Full license](LICENSE) · [Plain-language summary](https://exhibitexcellence.co/license.html) · [Third-party notices](THIRD_PARTY_NOTICES.md)
 
 The custom license permits free personal job seeking, including paid work, and free community assistance. Resale, paid access, paid client services and other commercial use require written permission. Your personal application materials are excluded. PyMuPDF combined-work compatibility remains unresolved; adding the project license does not waive third-party rights.
+
+## What’s new in v0.1.4-pilot
+
+Job rows show short posting-requirement excerpts, preserving required and nice-to-have wording. Unloaded descriptions are marked explicitly. The default pay filter hides annual USD salary/total-pay ranges wholly below your minimum; unpublished pay remains separate. Choose **Published ranges reaching minimum** for stricter screening or **Show all pay** to review bonus/equity possibilities. These filters preserve saved work. Sidebar badges and the list use the same filters and explain the retained totals.
+
+This release includes **194 configured employer feeds**, including **104 matches** in the optional 500-company revenue directory. The most recent verification round added 51 employers, including AbbVie, AECOM, Honeywell, Ford, Goldman Sachs, Comcast, M&T Bank, Oscar Health and Coupang. Supported public systems now include Greenhouse, Ashby, Workday, Lever, SmartRecruiters and Oracle Candidate Experience, plus scoped Amazon searches. Open **Full job description** for indexes that omit the text. A connection is not a promise of permanent access, complete worldwide coverage or a job match.
