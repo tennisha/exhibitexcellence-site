@@ -8,7 +8,7 @@ A local job-search utility for reviewing employer-published jobs, preparing appl
 
 ## Download the Windows pilot
 
-**[Download ExhibitExcellence for Windows — v0.1.5-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.5-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.5-pilot)
+**[Download ExhibitExcellence for Windows — v0.1.6-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.6-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.6-pilot)
 
 The application ZIP contains the Python source, launchers, employer configuration and user instructions needed to run the utility on your own computer. The website repository’s automatic Source code archives contain the website. A fresh application copy includes no creator resumes, API keys or application history. Free for personal job searches and free community assistance under the project license. No resale or commercial use without written permission. Third-party terms remain separate.
 
@@ -25,7 +25,7 @@ Employer feeds, job review, application tracking and reopening saved resume revi
 
 ## Install and launch
 
-1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.5-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
+1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.6-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
 2. Install Python if needed. Python 3.12 is the tested version. Enable **Add Python to PATH** and check `python --version` in a new PowerShell window.
 3. Double-click **Install-Pilot.cmd**. It creates a `.venv` in the application folder and installs required packages there.
 4. For formatted PDFs, also run **Install-PDF-Support.cmd**. DOCX-to-PDF exports require Microsoft Word desktop. The optional PDF library retains its own terms; the project license does not clear the unresolved PyMuPDF combined-work question.
@@ -101,7 +101,15 @@ People on v0.1.4 or earlier need one application update to get this button. Stop
 
 The custom license permits free personal job seeking, including paid work, and free community assistance. Resale, paid access, paid client services and other commercial use require written permission. Your personal application materials are excluded. PyMuPDF combined-work compatibility remains unresolved; adding the project license does not waive third-party rights.
 
-## Included in v0.1.5-pilot
+## Value-focused AI resume review
+
+With your own selected AI key and consent, EE reads the original resume, job description and saved experience. Action-only bullets are revised to foreground supported results or clearer contribution and scope. Existing accomplishments are sharpened while keeping their real outcomes, qualifiers, scale, periods and attribution. Documented qualitative value counts; metrics are not mandatory. Strong bullets can stay unchanged.
+
+If value is not documented, EE can ask **Optional outcome details** questions tied to the original bullet. These are not job requirements. Add facts you can substantiate, choose **Save responses**, then **Generate a new version**. Answers alone do not change a resume. The new wording still needs your acceptance. Previously provided outcomes remain available under **Already provided**.
+
+The review prioritizes up to 12 useful changes and up to 8 impact questions per run, within the original format. It does not invent savings, revenue, percentages, benefits or causal claims to make a bullet sound stronger. A separate AI factual review checks the changes and the questions. New engine reviews use these rules; earlier saved versions remain available.
+
+## Included in v0.1.6-pilot
 
 The new **Update employers** button retrieves compatible public company connections while preserving your workspace and unsaved Setup edits. Offline or invalid updates retain the previous list. It updates the employer catalog; it does not replace application code.
 
