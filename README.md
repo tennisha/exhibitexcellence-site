@@ -8,7 +8,7 @@ A local job-search utility for reviewing employer-published jobs, preparing appl
 
 ## Download the Windows pilot
 
-**[Download ExhibitExcellence for Windows — v0.1.7-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.7-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.7-pilot)
+**[Download ExhibitExcellence for Windows — v0.1.8-pilot](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.8-pilot/ExhibitExcellence-Windows-Tester.zip)** · [Release notes](https://github.com/tennisha/exhibitexcellence-site/releases/tag/v0.1.8-pilot)
 
 The application ZIP contains the Python source, launchers, employer configuration and user instructions needed to run the utility on your own computer. The website repository’s automatic Source code archives contain the website. A fresh application copy includes no creator resumes, API keys or application history. Free for personal job searches and free community assistance under the project license. No resale or commercial use without written permission. Third-party terms remain separate.
 
@@ -25,7 +25,7 @@ Employer feeds, job review, application tracking and reopening saved resume revi
 
 ## Install and launch
 
-1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.7-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
+1. [Download ExhibitExcellence-Windows-Tester.zip](https://github.com/tennisha/exhibitexcellence-site/releases/download/v0.1.8-pilot/ExhibitExcellence-Windows-Tester.zip). Right-click it, choose **Extract All**, then open the extracted folder.
 2. Install Python if needed. Python 3.12 is the tested version. Enable **Add Python to PATH** and check `python --version` in a new PowerShell window.
 3. Double-click **Install-Pilot.cmd**. It creates a `.venv` in the application folder and installs required packages there.
 4. For formatted PDFs, also run **Install-PDF-Support.cmd**. DOCX-to-PDF exports require Microsoft Word desktop. The optional PDF library retains its own terms; the project license does not clear the unresolved PyMuPDF combined-work question.
@@ -111,10 +111,10 @@ If value is not documented, EE can ask **Optional outcome details** questions ti
 
 The review prioritizes up to 12 useful changes and up to 8 impact questions per run, within the original format. It does not invent savings, revenue, percentages, benefits or causal claims to make a bullet sound stronger. A separate AI factual review checks the changes and the questions. New engine reviews use these rules; earlier saved versions remain available.
 
-## Included in v0.1.7-pilot
+## Included in v0.1.8-pilot
 
-**Check for updates** now checks both app improvements and employer additions. Available app releases can be verified, backed up, installed and restarted from EE while preserving saved work. New employer additions stay unselected. Existing AI action/value reviews and original-format PDF exports remain available.
+This release adds nine employer feeds and retains **Check for updates** for both app improvements and employer additions. Available app releases can be verified, backed up, installed and restarted from EE while preserving saved work. New employer additions stay unselected. Existing AI action/value reviews and original-format PDF exports remain available.
 
 Job rows show short posting-requirement excerpts, preserving required and nice-to-have wording. Unloaded descriptions are marked explicitly. The default pay filter hides annual USD salary/total-pay ranges wholly below your minimum; unpublished pay remains separate. Choose **Published ranges reaching minimum** for stricter screening or **Show all pay** to review bonus/equity possibilities. These filters preserve saved work. Sidebar badges and the list use the same filters and explain the retained totals.
 
-This release includes **194 configured employer feeds**, including **104 matches** in the optional 500-company revenue directory. The most recent verification round added 51 employers, including AbbVie, AECOM, Honeywell, Ford, Goldman Sachs, Comcast, M&T Bank, Oscar Health and Coupang. Supported public systems now include Greenhouse, Ashby, Workday, Lever, SmartRecruiters and Oracle Candidate Experience, plus scoped Amazon searches. Open **Full job description** for indexes that omit the text. A connection is not a promise of permanent access, complete worldwide coverage or a job match.
+This release includes **203 configured employer feeds**, including **113 matches** in the optional 500-company revenue directory. The December 28 batch adds nine verified feeds: Abbott Laboratories, American Express, CSX, Dell Technologies, FirstEnergy, Howmet Aerospace, Texas Instruments, Vulcan Materials and WM (Waste Management). Its checked public windows returned 6,470 listings across roles and countries; these are not candidate matches or guaranteed worldwide coverage. Supported public systems now include Greenhouse, Ashby, Workday, Lever, SmartRecruiters and Oracle Candidate Experience, plus scoped Amazon searches. Open **Full job description** for indexes that omit the text. A connection is not a promise of permanent access, complete worldwide coverage or a job match.

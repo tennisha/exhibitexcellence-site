@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_revision": "1a1ec1ff9b3f067c829604c9aff9e83d492e84dbcd809d11bdbecc1154fe5f2f",
+  "catalog_revision": "3102f24e63d4b5b7b8e32916c77d768554522189597721a05e6622c9e94086bb",
   "employers": [
     {
       "id": "redwoodsoftware",
@@ -2715,6 +2715,141 @@
       "connection_verified_at": "2026-12-25T05:33:24+00:00",
       "verification": "Public listing window, stable posting identities, first-page stability and a matching full description verified; exact loaded revenue-directory company name matched. Public visibility limits may apply.",
       "revenue_directory_name": "KLA"
+    },
+    {
+      "id": "abbott_laboratories",
+      "name": "Abbott Laboratories",
+      "provider": "workday",
+      "board_token": "abbott.wd5.myworkdayjobs.com/abbottcareers",
+      "careers_url": "https://abbott.wd5.myworkdayjobs.com/en-US/abbottcareers",
+      "industry_tags": [
+        "Health Care",
+        "Medical Products and Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:16:20+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "Abbott Laboratories"
+    },
+    {
+      "id": "csx",
+      "name": "CSX",
+      "provider": "oracle",
+      "board_token": "fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/CSXCareers",
+      "careers_url": "https://fa-eowa-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CSXCareers",
+      "industry_tags": [
+        "Transportation",
+        "Railroads"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:18:30+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "CSX"
+    },
+    {
+      "id": "waste_management",
+      "name": "Waste Management",
+      "provider": "oracle",
+      "board_token": "emcm.fa.us2.oraclecloud.com/WMCareers",
+      "careers_url": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/WMCareers",
+      "industry_tags": [
+        "Business Services",
+        "Waste Management"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:18:39+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "Waste Management"
+    },
+    {
+      "id": "texas_instruments",
+      "name": "Texas Instruments",
+      "provider": "oracle",
+      "board_token": "edbz.fa.us2.oraclecloud.com/CX",
+      "careers_url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX",
+      "industry_tags": [
+        "Technology",
+        "Semiconductors and Other Electronic Components"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:18:44+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "Texas Instruments"
+    },
+    {
+      "id": "firstenergy",
+      "name": "FirstEnergy",
+      "provider": "oracle",
+      "board_token": "fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/FirstEnergyCareers",
+      "careers_url": "https://fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/FirstEnergyCareers",
+      "industry_tags": [
+        "Energy",
+        "Utilities: Gas and Electric"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:24:25+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "FirstEnergy"
+    },
+    {
+      "id": "vulcan_materials",
+      "name": "Vulcan Materials",
+      "provider": "oracle",
+      "board_token": "vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/careers",
+      "careers_url": "https://vmcfa-prod-iccgjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers",
+      "industry_tags": [
+        "Materials",
+        "Building Materials, Glass"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:18:52+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "Vulcan Materials"
+    },
+    {
+      "id": "howmet_aerospace",
+      "name": "Howmet Aerospace",
+      "provider": "oracle",
+      "board_token": "fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+      "careers_url": "https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Aerospace & Defense",
+        "Aerospace & Defense"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:19:01+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "Howmet Aerospace"
+    },
+    {
+      "id": "dell_technologies",
+      "name": "Dell Technologies",
+      "provider": "oracle",
+      "board_token": "iawmqy.fa.ocs.oraclecloud.com/careers",
+      "careers_url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers",
+      "industry_tags": [
+        "Technology",
+        "Computers, Office Equipment"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:24:33+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "Dell Technologies"
+    },
+    {
+      "id": "american_express",
+      "name": "American Express",
+      "provider": "oracle",
+      "board_token": "egug.fa.us2.oraclecloud.com/CX_1",
+      "careers_url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "industry_tags": [
+        "Financials",
+        "Diversified Financials"
+      ],
+      "enabled": true,
+      "connection_verified_at": "2026-12-28T23:19:23+00:00",
+      "verification": "Official employer careers link/vendor-host association checked. Anonymous advertised public listing window, stable requisition identities, repeated first-page consistency and one matching substantive public description verified. Coverage is the returned public window, not guaranteed global availability.",
+      "revenue_directory_name": "American Express"
     }
   ]
 }
